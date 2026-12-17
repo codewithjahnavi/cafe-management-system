@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cafe Management System</title>
+      <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Cafe Management System</h1>
+    <p>Welcome to our Cafe!</p>
+    <div class="dashboard-banner">
+    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1200" alt="Cafe Banner">
+    <div class="banner-text">
+        <h2>Fresh Coffee, Happy Moments!</h2>
+        <p>Enjoy your favourite food and beverages.</p>
+    </div>
+</div>
+     <aside>
+        <h2>CafeFlow</h2>
+        <nav>
+            <a href="#Dashboard">Dashboard</a>
+            <a href="#menu">Menu Management</a>
+            <a href="#orders">Orders Management</a>
+        </nav>
+    </aside>
+        <section id="dashboard">
+            <h1>Dashboard</h1>
+            <p>Welcome To Cafe Management System</p>
+            <div class="dashboard-cards">
+
+    <div class="card">
+        <h3>Total Orders</h3>
+          <p id="totalOrders">0</p>
+    </div>
+
+    <div class="card">
+        <h3>Today's Sales</h3>
+         <p id="todaysSales">₹0</p>
+    </div>
+    <div class="card">
+        <h3>Total Customers</h3>
+         <p id="totalCustomers">0</p>
+    </div>
+    <div class="card">
+        <h3>Available Tables</h3>
+         <p id="availableTables">0</p>
+    </div>
+
+</div>
+        </section>
+        <section id="menu">
+            <h2>Menu Management</h2>
+            <p>Manage Cafe Food And Beverage Items</p>
+            <div class="menu form">
+                <input type="text" id="itemName" placeholder="Enter your item">
+                <select id="itemCategory">
+                    <option value="">Select Category</option>
+                    <option value="Breakfast">Breakfast</option>
+                    <option value="Lunch">Lunch</option>
+                    <option value="Snacks">Snacks</option>
+                    <option value="Beverages">Beverages</option>
+                </select>
+                  <input type="number" id="itemPrice" placeholder="Enter Price">
+              
+
+        <button id="addItemBtn">Add Item</button>
+
+    </div>
+    <div class="menu-list">
+        <div class="food-gallery">
+
+    <div class="food-card">
+        <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?w=400" alt="Breakfast">
+        <h3>Breakfast</h3>
+    </div>
+
+    <div class="food-card">
+        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=400" alt="Lunch">
+        <h3>Lunch</h3>
+    </div>
+
+    <div class="food-card">
+        <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=400" alt="Snacks">
+        <h3>Snacks</h3>
+    </div>
+
+    <div class="food-card">
+        <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=400" alt="Beverages">
+        <h3>Beverages</h3>
+    </div>
+
+</div>
+
+    <h3>Available Menu Items</h3>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Item Image</th>
+                <th>Category</th>
+                <th>Price</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="menuTableBody">
+        </tbody>
+    </table>
+
+</div>
+
+</section>
+<section id="orders">
+
+    <h2>Order Management</h2>
+    <p>Manage customer orders</p>
+    <div class="order-banner">
+    <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1200" alt="Fresh Cafe Food">
+    <div class="order-banner-text">
+        <h3>Good Food, Great Moments!</h3>
+        <p>Freshly prepared, served with love.</p>
+    </div>
+</div>
+
+   <div class="order-form">
+
+    <input type="text" id="customerName"
+        placeholder="Enter Customer Name">
+
+    <select id="orderType">
+        <option value="">Select Order Type</option>
+        <option value="Dine-in">Dine-in</option>
+        <option value="Takeaway">Takeaway</option>
+    </select>
+
+    <input type="number" id="tableNumber"
+        placeholder="Enter Table Number">
+
+    <select id="orderItem">
+        <option value="">Select Menu Item</option>
+    </select>
+
+    <input type="number" id="orderQuantity"
+        placeholder="Enter Quantity" min="1" value="1">
+
+    <button id="placeOrderBtn">Place Order</button>
+
+</div>
+<div class="order-list">
+
+    <h3>Customer Orders</h3>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Order ID</th>
+                <th>Customer Name</th>
+                <th>Order Type</th>
+                <th>Table Number</th>
+                <th>Total Amount</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="orderTableBody">
+        </tbody>
+    </table>
+            </div>
+            </section>
+
+            <section id="tables">
+
+    <h2>Table Management</h2>
+    <p>Manage cafe table availability</p>
+
+    <div class="table-form">
+
+        <input type="number" id="tableNo"
+            placeholder="Enter Table Number">
+
+        <input type="number" id="capacity"
+            placeholder="Seating Capacity">
+
+        <select id="tableStatus">
+            <option value="">Select Status</option>
+            <option value="Available">Available</option>
+            <option value="Occupied">Occupied</option>
+        </select>
+
+        <button id="addTableBtn">Add Table</button>
+
+    </div>
+    <div class="table-banner">
+    <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=1200" alt="Cafe Dining Area">
+    <div class="table-banner-text">
+        <h3>Comfortable Spaces, Happy Dining!</h3>
+        <p>Manage your cafe seating with ease.</p>
+    </div>
+</div>
+    <div class="table-list">
+
+    <h3>Table Records</h3>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Table Number</th>
+                <th>Seating Capacity</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="tableRecordsBody">
+        </tbody>
+    </table>
+
+</div>
+
+</section>
+<section id="billing">
+
+    <h2>Billing System</h2>
+    <p>Generate customer bills with GST</p>
+    <div class="billing-banner">
+    <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1200" alt="Cafe Coffee">
+    <div class="billing-banner-text">
+        <h3>Every Cup Has a Story!</h3>
+        <p>Simple billing, smooth service.</p>
+    </div>
+</div>
+
+    <div class="billing-form">
+
+        <input type="text" id="billOrderId"
+            placeholder="Enter Order ID">
+
+        <input type="text" id="billCustomer"
+            placeholder="Enter Customer Name">
+
+        <input type="number" id="billAmount"
+            placeholder="Enter Subtotal">
+
+        <button id="generateBillBtn">Generate Bill</button>
+
+    </div>
+
+    <div class="bill-details" id="billDetails">
+
+        <h3>Customer Bill</h3>
+
+        <p>Subtotal: <span id="billSubtotal">₹0</span></p>
+
+        <p>GST (5%): <span id="billGST">₹0</span></p>
+
+        <h3>Grand Total: <span id="grandTotal">₹0</span></h3>
+
+        <button id="printBillBtn">Print Bill</button>
+
+    </div>
+
+</section>
+<section id="reports">
+
+    <h2>Daily Sales Reports</h2>
+    <p>Track cafe daily sales and revenue</p>
+    <div class="reports-banner">
+    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1200" alt="Cafe Sales">
+    <div class="reports-banner-text">
+        <h3>Every Sale Counts!</h3>
+        <p>Track your cafe performance and growth.</p>
+    </div>
+</div>
+
+    <div class="sales-summary">
+
+        <div class="sales-card">
+            <h3>Total Orders</h3>
+            <p id="reportOrders">0</p>
+        </div>
+
+        <div class="sales-card">
+            <h3>Total Revenue</h3>
+            <p id="reportRevenue">₹0</p>
+        </div>
+
+        <div class="sales-card">
+            <h3>Total GST</h3>
+            <p id="reportGST">₹0</p>
+        </div>
+
+    </div>
+
+    <div class="sales-list">
+
+        <h3>Sales Records</h3>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Date</th>
+                    <th>Order ID</th>
+                    <th>Customer Name</th>
+                    <th>Amount</th>
+                </tr>
+            </thead>
+
+            <tbody id="salesTableBody">
+            </tbody>
+        </table>
+
+    </div>
+
+</section>
+<section id="inventory">
+
+    <h2>Inventory Management</h2>
+    <p>Track cafe ingredients and stock levels</p>
+
+    <div class="inventory-form">
+
+        <input type="text" id="stockName"
+            placeholder="Enter Item Name">
+
+        <input type="number" id="stockQuantity"
+            placeholder="Available Quantity">
+
+        <input type="number" id="minimumStock"
+            placeholder="Minimum Stock Level">
+
+        <button id="addStockBtn">Add Stock</button>
+
+    </div>
+    <div class="inventory-banner">
+    <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=1200" alt="Fresh Vegetables">
+    <div class="inventory-banner-text">
+        <h3>Fresh Ingredients, Better Taste!</h3>
+        <p>Keep track of your cafe stock.</p>
+    </div>
+</div>
+
+    <div class="inventory-list">
+
+        <h3>Stock Details</h3>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Item Name</th>
+                    <th>Available Quantity</th>
+                    <th>Minimum Stock</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="inventoryTableBody">
+            </tbody>
+        </table>
+
+    </div>
+
+</section>
+</main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

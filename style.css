@@ -1,0 +1,718 @@
+body {
+    background-color: #f5f0e8;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: #5c3317;
+    font-size: 32px;
+    text-align: center;
+}
+#dashboard {
+    margin-top: 30px;
+}
+
+#dashboard h2 {
+    color: #5c3317;
+    font-size: 26px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.dashboard-cards {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1;
+    text-align: center;
+}
+.card h3 {
+    color: #8b5e3c;
+    font-size: 18px;
+}
+
+.card p {
+    color: #5c3317;
+    font-size: 24px;
+    font-weight: bold;
+}
+aside {
+    background-color: #5c3317;
+    color: white;
+    width: 220px;
+    padding: 20px;
+}
+.app-layout {
+    display: flex;
+    gap: 25px;
+}
+
+main {
+    flex: 1;
+    padding: 20px;
+}
+aside h2 {
+    color: white;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+nav a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    margin-bottom: 10px;
+}
+nav a:hover {
+    background-color: #8b5e3c;
+    border-radius: 6px;
+}
+aside {
+    height: fit-content;
+    box-sizing: border-box;
+}
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    border-radius: 6px;
+    transition: 0.3s;
+}
+aside {
+    border-radius: 10px;
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.15);
+}
+#dashboard {
+    padding: 20px;
+}
+
+#dashboard h1 {
+    color: #5c3317;
+    text-align: left;
+    margin-bottom: 10px;
+}
+
+#dashboard > p {
+    color: #777;
+    margin-bottom: 25px;
+}
+.card {
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+#menu {
+    padding: 20px;
+    margin-top: 20px;
+}
+
+#menu h2 {
+    color: #5c3317;
+    margin-bottom: 10px;
+}
+
+#menu > p {
+    color: #777;
+    margin-bottom: 20px;
+}
+.menu-form {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.menu-form input,
+.menu-form select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    flex: 1;
+}
+#addItemBtn {
+    background-color: #5c3317;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#addItemBtn:hover {
+    background-color: #8b5e3c;
+}
+.menu-list {
+    margin-top: 25px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.menu-list table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.menu-list th,
+.menu-list td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+.menu-list h3 {
+    color: #5c3317;
+    margin-bottom: 15px;
+}
+
+.menu-list th {
+    background-color: #f0e4d7;
+    color: #5c3317;
+}
+#orders {
+    padding: 20px;
+    margin-top: 20px;
+}
+
+#orders h2 {
+    color: #5c3317;
+    margin-bottom: 10px;
+}
+
+#orders > p {
+    color: #777;
+    margin-bottom: 20px;
+}
+.order-form {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.order-form input,
+.order-form select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    flex: 1;
+}
+#placeOrderBtn {
+    background-color: #5c3317;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#placeOrderBtn:hover {
+    background-color: #8b5e3c;
+}
+.order-list {
+    margin-top: 25px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.order-list table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.order-list th,
+.order-list td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+.order-list h3 {
+    color: #5c3317;
+    margin-bottom: 15px;
+}
+
+.order-list th {
+    background-color: #f0e4d7;
+    color: #5c3317;
+}
+#tables {
+    padding: 20px;
+    margin-top: 20px;
+}
+
+#tables h2 {
+    color: #5c3317;
+    margin-bottom: 10px;
+}
+
+#tables > p {
+    color: #777;
+    margin-bottom: 20px;
+}
+.table-form {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.table-form input,
+.table-form select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    flex: 1;
+}
+#addTableBtn {
+    background-color: #5c3317;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#addTableBtn:hover {
+    background-color: #8b5e3c;
+}
+.table-list {
+    margin-top: 25px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.table-list table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table-list th,
+.table-list td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+.table-list h3 {
+    color: #5c3317;
+    margin-bottom: 15px;
+}
+
+.table-list th {
+    background-color: #f0e4d7;
+    color: #5c3317;
+}
+#billing {
+    padding: 20px;
+    margin-top: 20px;
+}
+
+#billing h2 {
+    color: #5c3317;
+    margin-bottom: 10px;
+}
+
+#billing > p {
+    color: #777;
+    margin-bottom: 20px;
+}
+.billing-form {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.billing-form input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    flex: 1;
+}
+#generateBillBtn {
+    background-color: #5c3317;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#generateBillBtn:hover {
+    background-color: #8b5e3c;
+}
+.bill-details {
+    background-color: white;
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 10px;
+    max-width: 400px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+.bill-details h3 {
+    color: #5c3317;
+    margin-bottom: 15px;
+}
+
+.bill-details p {
+    color: #555;
+    margin-bottom: 12px;
+}
+#printBillBtn {
+    background-color: #5c3317;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#printBillBtn:hover {
+    background-color: #8b5e3c;
+}
+#reports {
+    padding: 20px;
+    margin-top: 20px;
+}
+
+#reports h2 {
+    color: #5c3317;
+    margin-bottom: 10px;
+}
+
+#reports > p {
+    color: #777;
+    margin-bottom: 20px;
+}
+.sales-summary {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.sales-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+.sales-card h3 {
+    color: #8b5e3c;
+    font-size: 18px;
+}
+
+.sales-card p {
+    color: #5c3317;
+    font-size: 24px;
+    font-weight: bold;
+}
+.sales-list {
+    margin-top: 25px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.sales-list table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.sales-list th,
+.sales-list td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+.sales-list h3 {
+    color: #5c3317;
+    margin-bottom: 15px;
+}
+
+.sales-list th {
+    background-color: #f0e4d7;
+    color: #5c3317;
+}
+#inventory {
+    padding: 20px;
+    margin-top: 20px;
+}
+
+#inventory h2 {
+    color: #5c3317;
+    margin-bottom: 10px;
+}
+
+#inventory > p {
+    color: #777;
+    margin-bottom: 20px;
+}
+.inventory-form {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.inventory-form input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    flex: 1;
+}
+#addStockBtn {
+    background-color: #5c3317;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#addStockBtn:hover {
+    background-color: #8b5e3c;
+}
+.inventory-list {
+    margin-top: 25px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.inventory-list table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.inventory-list th,
+.inventory-list td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+.inventory-list h3 {
+    color: #5c3317;
+    margin-bottom: 15px;
+}
+
+.inventory-list th {
+    background-color: #f0e4d7;
+    color: #5c3317;
+}
+@media print {
+
+    body * {
+        visibility: hidden;
+    }
+
+    #billDetails,
+    #billDetails * {
+        visibility: visible;
+    }
+
+    #billDetails {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+    }
+
+}
+.dashboard-banner {
+    position: relative;
+    width: 100%;
+    height: 230px;
+    margin: 20px 0;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.dashboard-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.banner-text {
+    position: absolute;
+    top: 50%;
+    left: 35px;
+    transform: translateY(-50%);
+    color: white;
+}
+
+.banner-text h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.banner-text p {
+    font-size: 16px;
+}
+.food-gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin: 25px 0;
+}
+
+.food-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.food-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.food-card h3 {
+    padding: 12px;
+    margin: 0;
+}
+.order-banner {
+    position: relative;
+    height: 180px;
+    margin: 20px 0;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.order-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.order-banner-text {
+    position: absolute;
+    top: 50%;
+    left: 30px;
+    transform: translateY(-50%);
+    color: white;
+}
+
+.order-banner-text h3 {
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+.table-banner {
+    position: relative;
+    height: 180px;
+    margin: 20px 0;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.table-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.table-banner-text {
+    position: absolute;
+    top: 50%;
+    left: 30px;
+    transform: translateY(-50%);
+    color: white;
+}
+
+.table-banner-text h3 {
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+.billing-banner {
+    position: relative;
+    height: 180px;
+    margin: 20px 0;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.billing-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.billing-banner-text {
+    position: absolute;
+    top: 50%;
+    left: 30px;
+    transform: translateY(-50%);
+    color: white;
+}
+
+.billing-banner-text h3 {
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+.reports-banner {
+    position: relative;
+    height: 180px;
+    margin: 20px 0;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.reports-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.reports-banner-text {
+    position: absolute;
+    top: 50%;
+    left: 30px;
+    transform: translateY(-50%);
+    color: white;
+}
+
+.reports-banner-text h3 {
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+.inventory-banner {
+    position: relative;
+    height: 180px;
+    margin: 20px 0;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.inventory-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.inventory-banner-text {
+    position: absolute;
+    top: 50%;
+    left: 30px;
+    transform: translateY(-50%);
+    color: white;
+}
+
+.inventory-banner-text h3 {
+    font-size: 25px;
+    margin-bottom: 8px;
+}
