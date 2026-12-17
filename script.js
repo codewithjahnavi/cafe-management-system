@@ -76,8 +76,8 @@ function loadOrderItems() {
     const rows = menuTableBody.querySelectorAll("tr");
 
     rows.forEach(function (row) {
-        const name = row.cells[1].textContent;
-        const price = Number(row.cells[3].textContent.replace("₹", ""));
+       const name = row.cells[0].textContent;
+const price = Number(row.cells[2].textContent.replace("₹", ""));
 
         const option = document.createElement("option");
 
